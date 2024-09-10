@@ -2,5 +2,5 @@
 
 期末結訓行程
 【9/20】
-繳交第一版履歷表https://forms.gle/6GSmxHT8muLihWkk8
-就業區域調查+簡歷https://forms.gle/MZWWQLMxfeiTSHjVA
+* 繳交第一版履歷表https://forms.gle/6GSmxHT8muLihWkk8
+* 就業區域調查+簡歷https://forms.gle/MZWWQLMxfeiTSHjVA
