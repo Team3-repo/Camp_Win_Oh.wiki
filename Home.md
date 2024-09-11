@@ -5,6 +5,7 @@
 **高見龍**
 * [為你自己學 Git](https://gitbook.tw/)
 * [直播版 1hr](https://www.youtube.com/watch?v=j72-2ktvZV4)
+* [Git 面試題](https://www.youtube.com/watch?v=YxLqRxF_moY)
 
 ## 甘特圖
 [Google Sheet](https://docs.google.com/spreadsheets/d/16OLTQR1qZAN0fiJ-BZsVEPC0AIrrUnrtajsIIIvGUZ4/edit?gid=0#gid=0)
