@@ -2,7 +2,7 @@
 * [HTML to JSX Tool](https://transform.tools/html-to-jsx)
 
 ## Git 學習推薦
-**高見龍**
+**高見龍** (git領域的台灣KOL之一)
 * [為你自己學 Git](https://gitbook.tw/)
 * [直播版 1hr](https://www.youtube.com/watch?v=j72-2ktvZV4)
 * [Git 面試題](https://www.youtube.com/watch?v=YxLqRxF_moY)
