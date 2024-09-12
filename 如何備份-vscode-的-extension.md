@@ -1,3 +1,9 @@
+## 匯出 extensions.txt
+```code --list-extensions > extensions.txt```
+
+
+### 清單如下
+```
 blanu.vscode-styled-jsx
 bmewburn.vscode-intelephense-client
 cipchk.cssrem
@@ -52,3 +58,19 @@ streetsidesoftware.code-spell-checker
 stuart.unique-window-colors
 wallabyjs.console-ninja
 wallabyjs.quokka-vscode
+
+```
+## 匯入 extensions
+
+執行以下命令來讀取 .txt 檔案並安裝擴展：
+
+### 打開 windows 的 powershell
+
+```Get-Content extensions.txt | ForEach-Object { code --install-extension $_ }```
+
+這個命令會逐行讀取 extensions.txt，並使用 code --install-extension 來安裝每個擴展。
+
+### macOS
+
+`cat extensions.txt | xargs -L 1 code --install-extension
+`
